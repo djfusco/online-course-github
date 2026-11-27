@@ -1,0 +1,32 @@
+{
+  "linkset": [
+    {
+      "anchor": "/app/bef63ab769f1dce2/_sites/online-course/",
+      "item": [
+        {
+          "href": "/app/bef63ab769f1dce2/_sites/online-course/x/api",
+          "rel": "service"
+        }
+      ],
+      "service-desc": [
+        {
+          "href": "/app/bef63ab769f1dce2/_sites/online-course/x/api/openapi.json?profile=public",
+          "type": "application/json",
+          "title": "Public profile: operations that work without logging in"
+        },
+        {
+          "href": "/app/bef63ab769f1dce2/_sites/online-course/x/api/openapi",
+          "type": "application/json"
+        },
+        {
+          "href": "/app/bef63ab769f1dce2/_sites/online-course/x/api/openapi.json",
+          "type": "application/json"
+        },
+        {
+          "href": "/app/bef63ab769f1dce2/_sites/online-course/x/api/openapi.yaml",
+          "type": "application/yaml"
+        }
+      ]
+    }
+  ]
+}

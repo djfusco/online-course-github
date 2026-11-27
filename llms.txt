@@ -1,0 +1,28 @@
+# online-course
+
+HAXcms is a file-based CMS: authored pages and metadata are stored as portable files, not locked into a database-only workflow.
+The canonical site structure is `site.json`, represented in JSON Outline Schema (`id`, `parent`, `order`, `slug`, `location`, and `metadata`).
+Use HAX CLI and ecosystem tooling to maintain human-authored content while keeping machine-readable outputs synchronized.
+Managed files (feeds, search indexes, manifests, and this `llms.txt`) are generated artifacts and should be rebuilt by tooling.
+
+## Core resources
+- [site.json](/app/bef63ab769f1dce2/_sites/online-course/site.json): Canonical site manifest and navigation tree in JSON Outline Schema format.
+- [llms.txt](/app/bef63ab769f1dce2/_sites/online-course/llms.txt): LLM-oriented guide to this site and its machine-readable resources.
+- [llms-full.txt](/app/bef63ab769f1dce2/_sites/online-course/llms-full.txt): The whole site as one markdown document, in outline order.
+- [Whole site as HTML](/app/bef63ab769f1dce2/_sites/online-course/x/api/v1/site/export/html): Every page in one HTML document.
+- [AGENTS.md](/app/bef63ab769f1dce2/_sites/online-course/AGENTS.md): Instructions for AI agents working on this site's files.
+
+## Pages
+- [Start Here](/app/bef63ab769f1dce2/_sites/online-course/pages/item-course-syllabus/index.md): Welcome to Getting Started with HAX This short course takes about 15 minutes.
+- [Lesson 1: Finding Your Way Around HAX](/app/bef63ab769f1dce2/_sites/online-course/pages/item-lesson-1/index.md): Lesson 1 Overview HAX sites look like ordinary websites until you sign in.
+- [Reading a HAX Site](/app/bef63ab769f1dce2/_sites/online-course/pages/item-lesson-1-intro/index.md): Every HAX site is a set of pages arranged in an outline. Pages can sit under other pages, the way this page sits under Lesson 1.
+- [Editing a Page](/app/bef63ab769f1dce2/_sites/online-course/pages/item-lesson-1-content/index.md): Once you’re signed in, the bar at the top of the page has everything you need.
+- [Check Your Understanding](/app/bef63ab769f1dce2/_sites/online-course/pages/item-lesson-1-conclusion/index.md): Two quick questions to make sure the big ideas stuck. They aren’t graded.
+
+## Optional
+- [Search index](/app/bef63ab769f1dce2/_sites/online-course/lunrSearchIndex.json): Lunr corpus for quick full-text retrieval.
+- [RSS feed](/app/bef63ab769f1dce2/_sites/online-course/rss.xml): Site updates in RSS format.
+- [Atom feed](/app/bef63ab769f1dce2/_sites/online-course/atom.xml): Site updates in Atom format.
+- [Sitemap](/app/bef63ab769f1dce2/_sites/online-course/sitemap.xml): URL-level discovery map for the published site.
+- [Agent skills](/app/bef63ab769f1dce2/_sites/online-course/.well-known/agent-skills/index.json): Agent Skills discovery index (agentskills.io v0.2.0) listing skills that teach an agent how to read, author, audit, and remix this site.
+- [HAX skill catalog](https://raw.githubusercontent.com/haxtheweb/praw/stable/skills/index.json): Every HAX agent skill, maintained in PRAW; fetch skills this site does not ship from here.

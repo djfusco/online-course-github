@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>online-course</title>
+    <link>/app/bef63ab769f1dce2/_sites/online-course/</link>
+    <description></description>
+    <copyright>Copyright (C) 2026 /app/bef63ab769f1dce2/_sites/online-course</copyright>
+    <language>en</language>
+    <lastBuildDate>Thu, 26 Nov 2026 18:51:02 GMT</lastBuildDate>
+    <generator>HAXcms</generator>
+    <atom:link href="/app/bef63ab769f1dce2/_sites/online-course/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Start Here</title>
+      <link>/app/bef63ab769f1dce2/_sites/online-course/start-here</link>
+      <description>Welcome to Getting Started with HAX This short course takes about 15 minutes. By the end you’ll know how to move around a HAX site, edit a page, and add your own content. What you’ll be able to do Find any page using the site menu Turn on editing and change text on a page Add a block, such as an image or a video Save your work How this course works Lesson 1 introduces the editor. Each page builds on the one before, so go in order. Finish with a short self-check. It isn’t graded. You can’t bre...</description>
+      <category>syllabus</category>
+      <category>overview</category>
+      <guid>/app/bef63ab769f1dce2/_sites/online-course/start-here</guid>
+      <pubDate>Thu, 26 Nov 2026 18:51:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>Lesson 1: Finding Your Way Around HAX</title>
+      <link>/app/bef63ab769f1dce2/_sites/online-course/lesson-1</link>
+      <description>Lesson 1 Overview HAX sites look like ordinary websites until you sign in. Then a bar at the top gives you tools to edit pages, add pages, and change the whole site. This lesson walks through those tools. In this lesson Reading a HAX Site Editing a Page Check Your Understanding</description>
+      <category>lesson</category>
+      <category>overview</category>
+      <guid>/app/bef63ab769f1dce2/_sites/online-course/lesson-1</guid>
+      <pubDate>Thu, 26 Nov 2026 18:51:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>Reading a HAX Site</title>
+      <link>/app/bef63ab769f1dce2/_sites/online-course/lesson-1-introduction</link>
+      <description>Every HAX site is a set of pages arranged in an outline. Pages can sit under other pages, the way this page sits under Lesson 1. Look around Site menu: lists every page. Pages under another page are nested below it. Page title: the large heading at the top tells you where you are. Links in the text: take you to other pages in the site, like the ones in the Lesson 1 overview. Did you know? A HAX site is plain files: one site.json outline plus a folder of pages. You can copy it, publish it anyw...</description>
+      <category>intro</category>
+      <category>context</category>
+      <guid>/app/bef63ab769f1dce2/_sites/online-course/lesson-1-introduction</guid>
+      <pubDate>Thu, 26 Nov 2026 18:51:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>Editing a Page</title>
+      <link>/app/bef63ab769f1dce2/_sites/online-course/lesson-1-content</link>
+      <description>Once you’re signed in, the bar at the top of the page has everything you need. Follow these steps on this page. Try it Select Edit in the top bar. The page becomes editable. Click any paragraph and type. Text works like a word processor. Click a block, then Configure to change its settings, such as an image’s size or a heading’s style. Open Blocks to add something new: images, videos, tables, quizzes and more. You can also type / on an empty line to search for a block. Select Save . Your chan...</description>
+      <category>content</category>
+      <category>instruction</category>
+      <guid>/app/bef63ab769f1dce2/_sites/online-course/lesson-1-content</guid>
+      <pubDate>Thu, 26 Nov 2026 18:51:02 GMT</pubDate>
+    </item>
+    <item>
+      <title>Check Your Understanding</title>
+      <link>/app/bef63ab769f1dce2/_sites/online-course/lesson-1-conclusion</link>
+      <description>Two quick questions to make sure the big ideas stuck. They aren’t graded. You changed three paragraphs and added a table. What do you do before going to another page? Select Save in the top bar. Unsaved edits are lost if you leave and choose to discard them. Reflect What’s one page you’d like to build first? Add it now with Add page , then edit it using what you just learned. You finished the orientation. You’re ready to build your own course.</description>
+      <category>conclusion</category>
+      <category>summary</category>
+      <guid>/app/bef63ab769f1dce2/_sites/online-course/lesson-1-conclusion</guid>
+      <pubDate>Thu, 26 Nov 2026 18:51:02 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
